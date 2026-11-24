@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-24T00:48:08.619624",
+  "fetched_at": "2026-11-24T23:07:37.893468",
   "county": "McLennan",
   "source": "McLennan County, TX -- EagleWeb Recorder + FC Postings + McLennan CAD",
   "date_range": {
@@ -45,7 +45,7 @@
         "Has address"
       ],
       "score": 75,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-11",
       "rid": "96c1980fd5ed110b",
       "content_hash": "b888779a97b63d56",
@@ -78,7 +78,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-09-28",
       "rid": "6606e927abcd708a",
       "content_hash": "61ac02eaad4fc243",
@@ -111,7 +111,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-09-28",
       "rid": "e0696f429cfe1671",
       "content_hash": "388cf2de7b8ab19b",
@@ -144,7 +144,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-09-28",
       "rid": "5e80866d04b760cf",
       "content_hash": "3b057aa1e698a781",
@@ -177,7 +177,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-09-28",
       "rid": "e76352dcd21ac2e3",
       "content_hash": "4cf69ceaf1dc94f8",
@@ -210,7 +210,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-09-28",
       "rid": "f17fa627b901c658",
       "content_hash": "14501eb67a814746",
@@ -243,7 +243,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-09-28",
       "rid": "5cb9d0a40c961ef5",
       "content_hash": "4eb9ddaaa669352b",
@@ -276,7 +276,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-09-28",
       "rid": "42cd24f957a4592e",
       "content_hash": "0e1266c9878eedf7",
@@ -309,7 +309,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-09-28",
       "rid": "a99a792d1a203cd1",
       "content_hash": "9232a5ad2ef82970",
@@ -342,7 +342,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-09-28",
       "rid": "3c60beb42fb2282b",
       "content_hash": "5f75bc0556a5c287",
@@ -375,7 +375,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-09-28",
       "rid": "978f2c8cb0344567",
       "content_hash": "84b465a3498e2d88",
@@ -408,7 +408,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-09-28",
       "rid": "5776af568c47bb82",
       "content_hash": "9208434f109c1759",
@@ -441,7 +441,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-09-28",
       "rid": "90a5b6764f11cf49",
       "content_hash": "c508dc0e7571cb6f",
@@ -474,7 +474,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-01",
       "rid": "3ea0533f67c178ef",
       "content_hash": "ea39ab3be91c5e7d",
@@ -507,7 +507,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-01",
       "rid": "01e226690d7683eb",
       "content_hash": "fd8a2fe1af41e0e1",
@@ -540,7 +540,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-02",
       "rid": "ce229eed5254dbda",
       "content_hash": "29c943dcf24ccb73",
@@ -573,7 +573,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-02",
       "rid": "48586fc299a2d51c",
       "content_hash": "288cd5453fa3cf2e",
@@ -606,7 +606,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-02",
       "rid": "65f8b76814007e39",
       "content_hash": "316b8c64818b8545",
@@ -639,7 +639,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-02",
       "rid": "0721be5a90490d66",
       "content_hash": "3c36719d263aa9ab",
@@ -672,7 +672,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-02",
       "rid": "ad4a75914e659e1d",
       "content_hash": "93dc7e6c45cc7313",
@@ -705,7 +705,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-02",
       "rid": "e116244e5936f102",
       "content_hash": "417a4931c539f206",
@@ -738,7 +738,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-10",
       "rid": "9e2fa501464a74bc",
       "content_hash": "f59059dc9c0394a0",
@@ -771,7 +771,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-14",
       "rid": "097b0c90b1a07354",
       "content_hash": "7ca56ff4f288f45d",
@@ -804,7 +804,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-14",
       "rid": "2821e5fa8c90017f",
       "content_hash": "a95dea5298578741",
@@ -837,7 +837,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-16",
       "rid": "0ae3abb682973c22",
       "content_hash": "68c47d581681440a",
@@ -870,7 +870,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-23",
       "rid": "275348ee95275d2f",
       "content_hash": "0e3b49e53f4d6253",
@@ -903,7 +903,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-23",
       "rid": "55cdf539c3a513bc",
       "content_hash": "a2004d0f16345a5e",
@@ -936,7 +936,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-23",
       "rid": "94ce807523cf38c2",
       "content_hash": "423ade07f2077923",
@@ -969,7 +969,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-23",
       "rid": "44b1cf86c8134c69",
       "content_hash": "9ceef1d1857ce64d",
@@ -1002,7 +1002,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-23",
       "rid": "426c66a011912439",
       "content_hash": "e63105bcc5289076",
@@ -1035,7 +1035,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-23",
       "rid": "5c69ba303efe08c4",
       "content_hash": "1ad7641d932a5a1e",
@@ -1068,7 +1068,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-23",
       "rid": "4cf6213eb77873c4",
       "content_hash": "bd7ddd1f1e699b45",
@@ -1101,7 +1101,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-29",
       "rid": "4a3b061bb5e13d54",
       "content_hash": "143e22ed409c756e",
@@ -1134,7 +1134,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-29",
       "rid": "c399b8d8a4fc9070",
       "content_hash": "e4b0528051f3982d",
@@ -1167,7 +1167,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-29",
       "rid": "e8ad4dabfce21a8e",
       "content_hash": "844377b48903a53c",
@@ -1200,7 +1200,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-29",
       "rid": "0815fafd31150ad0",
       "content_hash": "079d349fd9d84490",
@@ -1233,7 +1233,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-29",
       "rid": "7ca195490debac26",
       "content_hash": "58a701fa68414d8a",
@@ -1266,7 +1266,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-29",
       "rid": "40e3ff22636f9650",
       "content_hash": "71501956930536a7",
@@ -1299,7 +1299,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-29",
       "rid": "acbc5d227d34a52f",
       "content_hash": "280f690182a90dfe",
@@ -1332,7 +1332,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-29",
       "rid": "8b0e1ca1567fb379",
       "content_hash": "a859f35582281803",
@@ -1365,7 +1365,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-30",
       "rid": "e6cf4c260265a787",
       "content_hash": "2d03b7fa0231279d",
@@ -1398,7 +1398,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-30",
       "rid": "c6e3c09772040c7f",
       "content_hash": "dfd1691a79beb5f5",
@@ -1431,7 +1431,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-30",
       "rid": "faea8f977e5efd09",
       "content_hash": "bf59a95561343b8f",
@@ -1464,7 +1464,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-30",
       "rid": "39682de7688f6975",
       "content_hash": "523a9356b053ca2a",
@@ -1497,7 +1497,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-30",
       "rid": "be5ac97f843ebe88",
       "content_hash": "94f3450da15271f0",
@@ -1530,7 +1530,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-06",
       "rid": "6949fbb4d2f1f2db",
       "content_hash": "56f6b0b561ced65f",
@@ -1563,7 +1563,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-06",
       "rid": "220c00db471586e9",
       "content_hash": "6a80a632bb9b1eb4",
@@ -1596,7 +1596,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-06",
       "rid": "bd926b9260ac737d",
       "content_hash": "521fbd37f42afed0",
@@ -1629,7 +1629,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-06",
       "rid": "9c16096f50e2ebde",
       "content_hash": "b9c0003a4db1e28d",
@@ -1662,7 +1662,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-06",
       "rid": "eb8334c4ef653e9a",
       "content_hash": "9801771f7dac72a0",
@@ -1695,7 +1695,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-06",
       "rid": "3934dd91614ec542",
       "content_hash": "38779c88420923a8",
@@ -1728,7 +1728,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-06",
       "rid": "7bb661a848b7b7c5",
       "content_hash": "cf8cef4a716bab3f",
@@ -1761,7 +1761,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-06",
       "rid": "c607aa8e05b265f3",
       "content_hash": "86b09b6bbc71bddc",
@@ -1794,7 +1794,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-07",
       "rid": "899466018671fae5",
       "content_hash": "db6640127ba53f11",
@@ -1827,7 +1827,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-09",
       "rid": "9ffa8302999707be",
       "content_hash": "6b1029613da4899a",
@@ -1860,7 +1860,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-09",
       "rid": "974a8126ed37c163",
       "content_hash": "564f082bfd0a5222",
@@ -1893,7 +1893,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-09",
       "rid": "ab5e628e94528e6b",
       "content_hash": "37ee31f5a1b1f99a",
@@ -1926,7 +1926,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-09",
       "rid": "11f8d9aa97857499",
       "content_hash": "26f24339c7922ebb",
@@ -1959,7 +1959,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-09",
       "rid": "b23dfb618ce3131d",
       "content_hash": "fd767e50ea9cba4e",
@@ -1992,7 +1992,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-11",
       "rid": "642758496b3d35a1",
       "content_hash": "a5ff58b18e369e3c",
@@ -2025,7 +2025,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-11",
       "rid": "983d42f7a19f43ad",
       "content_hash": "d43f35a4ea40feeb",
@@ -2058,7 +2058,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-11",
       "rid": "340fa5c7a67a134b",
       "content_hash": "9e54433048cf1c22",
@@ -2091,7 +2091,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-11",
       "rid": "5f00d5f25e17c5e9",
       "content_hash": "b5371f8066f951d1",
@@ -2124,7 +2124,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-14",
       "rid": "c3c9b6d2cfa5a354",
       "content_hash": "9ac812c30cb32309",
@@ -2157,7 +2157,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-16",
       "rid": "4a1a90bda9124074",
       "content_hash": "1f1bfd3ecb7891cb",
@@ -2190,7 +2190,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-16",
       "rid": "e5f0b4ac290669a6",
       "content_hash": "c18e5d3beff36e9f",
@@ -2223,7 +2223,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-23",
       "rid": "11de832c782d4153",
       "content_hash": "5854f9520034ea9c",
@@ -2256,7 +2256,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-23",
       "rid": "37b369f7bf821162",
       "content_hash": "40621dfe317431d4",
@@ -2289,7 +2289,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-23",
       "rid": "78bbf84d00ae2ac0",
       "content_hash": "44792c9858e50008",
@@ -2322,7 +2322,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-23",
       "rid": "287dd66ad9217539",
       "content_hash": "f6d2d8f898c38651",
@@ -2355,7 +2355,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-23",
       "rid": "d4e7c47367748f85",
       "content_hash": "6991eb9197fc4613",
@@ -2388,7 +2388,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-23",
       "rid": "0849efd559cdba4e",
       "content_hash": "aae05c476436723b",
@@ -2421,7 +2421,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-23",
       "rid": "3c783d8470793231",
       "content_hash": "02697aeeb449a870",
@@ -2454,7 +2454,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-23",
       "rid": "acbe89ff1d5fda0a",
       "content_hash": "7c0a1d977a01921e",
@@ -2487,7 +2487,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-30",
       "rid": "6bf00a36af27803a",
       "content_hash": "401bcb361aae8fc1",
@@ -2520,7 +2520,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-30",
       "rid": "10f2b7a4ad406530",
       "content_hash": "75dd7ef1d872b7e3",
@@ -2553,7 +2553,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-10-30",
       "rid": "0fd9e8ff9f13beed",
       "content_hash": "24b0bbbc96e7c05f",
@@ -2586,7 +2586,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-06",
       "rid": "5d3e6470ff6b6a7f",
       "content_hash": "00b4b55f6fcbec1e",
@@ -2619,7 +2619,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-06",
       "rid": "0fb79c7a5549ffb5",
       "content_hash": "c201f948b17a194d",
@@ -2652,7 +2652,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-06",
       "rid": "c5ab989543d297c5",
       "content_hash": "6a5b37d8fddfe2ae",
@@ -2685,7 +2685,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-06",
       "rid": "7ed7293bc129dac3",
       "content_hash": "c72dd8aef4738dcc",
@@ -2718,7 +2718,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-11",
       "rid": "f2da8e6bd9fa632e",
       "content_hash": "2cbc8f7b7d2b6531",
@@ -2751,7 +2751,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-11",
       "rid": "7c4c2526227317bb",
       "content_hash": "6ebb62139e1df7d8",
@@ -2784,7 +2784,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-11",
       "rid": "e8ffdd53496f84a8",
       "content_hash": "03ddf9a218d9ec5f",
@@ -2817,7 +2817,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-11",
       "rid": "b4206613056c4df5",
       "content_hash": "7fd639fd80c5b707",
@@ -2850,7 +2850,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-11",
       "rid": "601cef4c3e6c152b",
       "content_hash": "9933d842ba6e90b2",
@@ -2883,7 +2883,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-13",
       "rid": "a47d0fb2789ae29b",
       "content_hash": "6a29984ae3b7f9be",
@@ -2916,7 +2916,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-19",
       "rid": "e98be4475c3ad46e",
       "content_hash": "b8c2d137174a8ac5",
@@ -2949,7 +2949,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-19",
       "rid": "f37bbba8b2aad946",
       "content_hash": "eeeed44e3dc9fa35",
@@ -2982,7 +2982,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-20",
       "rid": "91c8dd05fbdeda8f",
       "content_hash": "41218ff37d9454cd",
@@ -3015,7 +3015,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-20",
       "rid": "9197198bd23659f3",
       "content_hash": "90d34ada519780eb",
@@ -3048,7 +3048,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-20",
       "rid": "6761ea6939d0c50f",
       "content_hash": "717496ebdc563326",
@@ -3081,7 +3081,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-11",
       "rid": "bf08452d8953b955",
       "content_hash": "63d5c721dfd8cd91",
@@ -3114,7 +3114,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-11",
       "rid": "f40041cf87915ae7",
       "content_hash": "223eb66799b684bc",
@@ -3147,7 +3147,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-20",
       "rid": "c07d5a9be8db717c",
       "content_hash": "35da50a96badc8ed",
@@ -3180,7 +3180,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-20",
       "rid": "702136c8001f6287",
       "content_hash": "f350d2f6a841d2f0",
@@ -3213,7 +3213,7 @@
         "Has address"
       ],
       "score": 60,
-      "status": "CHANGED",
+      "status": "EXISTING",
       "first_seen": "2026-11-20",
       "rid": "f2a7cb99f2fe5a81",
       "content_hash": "b7f16b1be2c75dfe",
